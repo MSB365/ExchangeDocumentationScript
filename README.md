@@ -292,13 +292,6 @@ Register-ScheduledTask -TaskName "Exchange Documentation" -Action \$action -Trig
 ### Azure Automation Example
 The script can be adapted for Azure Automation runbooks for cloud-based scheduling.
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (\`git checkout -b feature/AmazingFeature\`)
-3. Commit your changes (\`git commit -m 'Add some AmazingFeature'\`)
-4. Push to the branch (\`git push origin feature/AmazingFeature\`)
-5. Open a Pull Request
 
 ### Development Guidelines
 - Follow PowerShell best practices
@@ -330,43 +323,3 @@ The script can be adapted for Azure Automation runbooks for cloud-based scheduli
 - Basic on-premises and Exchange Online support
 - CSV and HTML report generation
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🆘 Support
-
-### Getting Help
-- Check the [Issues](https://github.com/yourusername/exchange-documentation-script/issues) page
-- Review the troubleshooting section
-- Ensure you have the latest version
-
-### Reporting Issues
-When reporting issues, please include:
-- PowerShell version (\`\$PSVersionTable\`)
-- Exchange environment details
-- Error messages (full text)
-- Steps to reproduce
-
-### Feature Requests
-Feature requests are welcome! Please:
-- Check existing issues first
-- Provide detailed use case
-- Explain expected behavior
-
-## 🙏 Acknowledgments
-
-- Microsoft Exchange Team for comprehensive PowerShell cmdlets
-- PowerShell community for best practices and examples
-- Contributors and testers who helped improve the script
-
-## 📞 Contact
-
-- **Author**: [Your Name]
-- **Email**: [your.email@domain.com]
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **LinkedIn**: [Your LinkedIn Profile]
-
----
-
-**⭐ If this script helps you, please consider giving it a star on GitHub!**
